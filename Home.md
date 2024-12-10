@@ -63,6 +63,11 @@ npm run dev
 
 http://localhost
 
+コンテナ落とす
+```
+./vendor/bin/sail down
+```
+
 
 
 

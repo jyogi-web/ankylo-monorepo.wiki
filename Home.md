@@ -63,6 +63,11 @@ npm run dev
 
 http://localhost
 
+http://localhost:8080
+
+-> ユーザー・パスを入れては入れるかチェック
+
+
 コンテナ落とす
 ```
 ./vendor/bin/sail down

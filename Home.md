@@ -45,7 +45,7 @@ DB_PASSWORD=プロジェクト作成者のパスワードに合わせる
 ./vendor/bin/sail up -d
 ```
 
-必要なものを作成
+DB関係に必要なものを作成
 ```
 ./vendor/bin/sail php artisan key:generate
 ./vendor/bin/sail php artisan migrate
@@ -60,9 +60,10 @@ npm install
 ```
 npm run dev
 ```
-```
+
 http://localhost
-```
+
+
 
 
 

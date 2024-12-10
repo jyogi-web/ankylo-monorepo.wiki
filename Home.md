@@ -51,8 +51,18 @@ DB_PASSWORD=プロジェクト作成者のパスワードに合わせる
 ./vendor/bin/sail php artisan migrate
 ```
 
-npm 関係作成
+npm関係(React,Tailwind)作成
 ```
-npm run build
+npm install
+```
+
+開発環境立ち上げ
+```
 npm run dev
 ```
+```
+http://localhost
+```
+
+
+

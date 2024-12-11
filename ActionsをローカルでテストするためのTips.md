@@ -1,5 +1,5 @@
 ## ローカルでActionsを実行方法
-`act`ツールを使用します
+`act`ツールを使用します.  
 https://github.com/nektos/act  
 ## 導入方法
 ```

@@ -15,3 +15,5 @@ choco install act-cli
 # Windows Scoop
 scoop install act
 ```
+## 参考
+chttps://qiita.com/wwalpha/items/6c303dcf04e236238315

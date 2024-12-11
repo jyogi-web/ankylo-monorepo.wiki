@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     %% ユーザー関連
     Users ||--o{ Rooms : 作成する
@@ -24,3 +25,4 @@ erDiagram
 
     %% 認証トークン関連
     AuthTokens ||--|| Users : 所有する
+`

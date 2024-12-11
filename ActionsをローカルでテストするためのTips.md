@@ -16,4 +16,4 @@ choco install act-cli
 scoop install act
 ```
 ## 参考
-chttps://qiita.com/wwalpha/items/6c303dcf04e236238315
+[【ACT】GitHub Actions のローカル実行ツール使ってみた](https://qiita.com/wwalpha/items/6c303dcf04e236238315)

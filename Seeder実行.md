@@ -5,5 +5,5 @@
 ```./vendor/bin/sail php artisan db:seed --class=DeckSeeder```
 
 
-=>上記のコマンドを実行しなくても下記のコマンド一行で一度にすべてのSeeder実行ができた
+=>上記のコマンドを実行しなくても下記のコマンド一行で一度にすべてのSeeder実行ができるようにした　　
 ```./vendor/bin/sail php artisan migrate:refresh --seed```
